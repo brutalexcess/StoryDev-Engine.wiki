@@ -1,7 +1,7 @@
 Here you will find information on how to use the engine, compile it using the Haxe toolkit with Neko, and editors to use with this engine.
 
 1. [Installing the Engine](https://github.com/MintPaw/StoryDev-Engine/wiki/Installing-the-Engine)
-2. Engine Common Commands
+2. [Engine Common Commands](https://github.com/MintPaw/StoryDev-Engine/wiki/Engine-Common-Commands)
 3. Compiling the Engine
 4. Creating Content
 
