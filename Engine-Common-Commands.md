@@ -22,10 +22,7 @@ Output in Passage:
 `<a href="event:appendShow('More text.\n');">My Text</a>`
 
 ### string
-Gives you access to the 'string' data type in Haxe.
-
-**Example**
-`var myString:string;`
+Gives you access to the [string](http://api.haxe.org/Std.html#string) function from the Std class.
 
 ### trace
 Simply displays a message in the console to allow you to debug your interactive story.
