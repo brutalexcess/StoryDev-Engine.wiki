@@ -19,7 +19,7 @@ The `appendLink` command will create an anchor link within the HTML text with th
 `appendLink("My Text", "appendShow('More text.\n');");`
 
 Output in Passage:
-`<a href="event:appendShow('More text.\n');">My Text</a>`
+`[My Text|appendShow('More text.\n');]`
 
 ### string
 Gives you access to the [string](http://api.haxe.org/Std.html#string) function from the Std class.
