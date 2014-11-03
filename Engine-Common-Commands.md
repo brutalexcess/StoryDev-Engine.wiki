@@ -1,4 +1,4 @@
-When writing a story, you probably want to know how to execute commands that are available within the engine. Every passages "Text" field/property accepts Haxe code; unfortunately that is all it can accept. Consequently, that means that Passages will only accept Haxe code as input. Writing text like it were an actual passage is just not possible. In a way, Passages are functions in and of themselves.
+When writing a story, you probably want to know how to execute commands that are available within the engine. Every passages "Text" field/property accepts Haxe code; unfortunately that is all it can accept. Consequently, that means that Passages will only accept Haxe code as input. Writing text like it were an actual passage is just not possible. In a way, Passages are functions in and of themselves. The `htmlText` added to Passages now applies text that does not have to be code to run. Anything written here will be written to the display of the Passage directly (even Haxe code is not parsed).
 
 Below is a list of commands you can use in the text field to execute and cause certain things to happen.
 
