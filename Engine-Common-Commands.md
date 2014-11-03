@@ -110,7 +110,16 @@ Hides the background image, if any.
 This returns the player to their last played Passage. Most commonly used on a link.
 
 **Example**
-`goBack();`
+    goBack();
+
+### rand
+The returns a random number between the inclusive lower-bound number (minimum) and the inclusive upper-bound number (max).
+
+**Example**
+    number = rand(0, 50);
+    trace(number);
+
+Displays a random number between 0 and 50.
 
 ### parseJson
 You can parse a string and turn it into usable a JSON object. The following example allows you to parse JSON from a string and display a message:
