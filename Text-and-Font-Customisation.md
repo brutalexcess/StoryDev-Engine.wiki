@@ -11,7 +11,7 @@ Known Font names:
 This function allows you to set the format of links. The name of a recognised registered font (this font must be included with the engine), the size and colour.
 
 **Example**
-    setLinkFormat("main-bold", 12, 0x0000FF);
+    `setLinkFormat("main-bold", 12, 0x0000FF);`
 
 This sets the link format to Bold with the Open Sans format, with a size of 12 and a colour of blue. For a list of hexadecimal colours, check out [this page](http://www.color-hex.com/).
 
@@ -22,7 +22,7 @@ Same as above, but sets the format for the text of the passage.
 This sets the colour of the background.
 
 **Example**
-    setBGColor(0xFFFFFF);
+    `setBGColor(0xFFFFFF);`
 
 This sets the background to white.
 
@@ -30,7 +30,7 @@ This sets the background to white.
 This sets the colour and transparency of the Passage background.
 
 **Example**
-    setPassageColor(0x000000, .4);
+    `setPassageColor(0x000000, .4);`
 
 This sets the colour of the passage background to black with an alpha of 40%. 100% means the background will fully black.
 
@@ -38,4 +38,4 @@ This sets the colour of the passage background to black with an alpha of 40%. 10
 This sets the font colour of the Menu text.
 
 **Example**
-    setMenuTextColor(0x000000);
+    `setMenuTextColor(0x000000);`
