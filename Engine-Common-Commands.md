@@ -36,6 +36,12 @@ In JSON, the Passage properties include:
 ### string
 Gives you access to the [string](http://api.haxe.org/Std.html#string) function from the Std class.
 
+### newLine
+The `newLine()` function returns a string that represents a new line. You can use this in appendShow() and appendLink() functions to prevent complications and the misinterpretation of links.
+
+**Example**
+`appendLink('My Link', 'appendShow(newLine() + "Hello, there!");');`
+
 ### trace
 Simply displays a message in the console to allow you to debug your interactive story.
 
@@ -80,7 +86,7 @@ Modifies the volume to 50% and increases the pitch by 25%.
 Displays an image beside the Passage, displaying a character, at the given path. When the Passage is changed, the display is reset.
 
 **Example**
-`showCharImage('character.png');`
+`showCharImage('character');`
 
 There is also a second parameter: `showCharImage('character.png', true);`
 
@@ -98,7 +104,7 @@ Just like above, there is an optional parameter to set to `true` if you want to 
 Displays a background image behind the Passage. This does not reset when a new Passage is displayed.
 
 **Example**
-`showBGImage('background.png');`
+`showBGImage('background');`
 
 ### removeBGImage
 Hides the background image, if any.
