@@ -165,11 +165,17 @@ The following properties apply to a Game Event:
 * id - required by the engine
 * code - the code to run when called
 
+**Note: This feature is redundant as of version 1.0.5**
+
 ### stopEvent
 The `stopEvent(id);` function removes the given Game Event ID from the loop. This Game Event will no longer be called when a new passage is displayed.
 
+**Note: This feature is redundant as of version 1.0.5**
+
 ### callEvent
 The `callEvent(id);` function simply executes the code of the given Game Event.
+
+**Note: This feature is redundant as of version 1.0.5**
 
 ### transCharImage
 Allows you to change the size and position of the Character Image within a given time frame. The time given will animate the change from its previous position and size, to the given position and size.
